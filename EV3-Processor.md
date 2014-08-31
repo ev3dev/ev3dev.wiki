@@ -877,7 +877,7 @@ This is based on the lms2012 code and hardware schematic revision J. Both are no
     <td>P_EN</td>
     <td>System power enable</td>
   </tr>
-</table></td>
+  </td>
     <td>0</td>
     <td></td>
     <td><i>N/C</i></td>
