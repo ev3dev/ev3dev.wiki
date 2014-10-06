@@ -181,7 +181,7 @@ There are a number of programming languages available to use. The brick can run 
 
 - [[Using brickstrap to cross compile and debug]]
 - [C++ language bindings/samples](https://github.com/fdetro/ev3dev-lang)
-- [Google Go](https://github.com/mattrajca/GoEV3)
+- [Google Go](https://github.com/ldmberman/GoEV3)
 - [Node.js](https://github.com/WasabiFan/ev3dev-NodeJS)
 - Python [Rubik's cube solver](https://github.com/mindboards/ev3dev/issues/63#issuecomment-42717732) and [balancing robot](https://gist.github.com/dlech/11098915)
 
