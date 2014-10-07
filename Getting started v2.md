@@ -1,3 +1,9 @@
+---
+
+**This page has been obsoleted as of October 2014. Please refer to <http://www.ev3dev.org/docs/getting-started>.**
+
+---
+
 ## Introduction
 
 By the time you get to this page, you probably already know that ev3dev is Debian Linux for the LEGO Mindstorms EV3. If you have more basic questions, check out the [[FAQ|Frequently Asked Questions]].
