@@ -67,11 +67,12 @@ If you have not already, make sure you have followed the instructions in [Gettin
 
     * You can plug a USB keyboard into the EV3 and log in. Run `ifconfig` to show the network status. Use Shift+PgUp if you need to scroll. Look for usb0. It should have an address assigned of 192.168.137.*.
 
-    * We know the address starts with "192.168.137.", so we can just try pinging all 253 possible addresses. On a command prompt in Windows, run:
+    * We know the address starts with "192.168.137.", so we can use `arp` to find the address (thanks @Angeliqe for the tip!). On a command prompt in Windows, run:
 
-            C:\>for /l %x in (2,1,254) do ping -n 1 -w 10 192.168.137.%x | find "Reply"
+            C:\>arp -a | find "192.168.137" | find "dynamic"
+            192.168.137.84 02-16-53-43-50-68 dynamic
 
-        Watch for the line that has a reply and that is the address of your EV3.
+        The address of the EV3 in this example is `192.168.137.84`.
 
 6. Now we are going to connect to the EV3 using ssh. To do this, you need a program called [PuTTY](http://www.chiark.greenend.org.uk/%7Esgtatham/putty/).
 
