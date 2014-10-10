@@ -45,7 +45,7 @@ The Linux device model also supports _device classes_. The supported tacho motor
 
 Notice that the final directory name in the device class tree corresponds to the directory name in the `legoev3` bus tree.
 
-The number after the `tacho-motor` increments every time `ev3dev` detects that you've plugged a motor in - and it has nothing to do with the por name. We'll show you how to get the port name next.
+The number after the `tacho-motor` increments every time `ev3dev` detects that you've plugged a motor in - and it has nothing to do with the port name. We'll show you how to get the port name next.
 
 ## Tacho Motor Attributes
 

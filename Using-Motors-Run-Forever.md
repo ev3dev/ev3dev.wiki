@@ -11,6 +11,7 @@ This page introduces the fundamental `run_forever` mode of the `ev3dev` motor dr
 - [`regulation_mode`](#TachoMotorRegulationMode)
 - [`duty_cycle_sp`](#TachoMotorDutyCycleSP)
 - [`run`](#TachoMotorRun)
+- [`estop`](#TachoMotorEStop)
 - [`pulses_per_second_sp`](#TachoMotorPulsesPerSecondSP)
 - [`stop_mode`](#TachoMotorStopMode)
 
@@ -95,7 +96,7 @@ Yep, that was the last reasonable value that was set!
 
 ### <a name="TachoMotorRun"/>Tacho Motor `run`
 
-The `run` attribute is a numerical value - 0 means stop, anthing else means run
+The `run` attribute is a numerical value - 0 means stop, anthing else means run.
 
 Here we will force the motor to run at the desired `duty_cycle_sp` forever. You can update the `duty_cycle_sp` while the motor is running.
 
@@ -130,6 +131,35 @@ idle
 ```
 
 The motor should gently "coast" to a stop. We'll discuss making the motor "brake" instead of coast a bit later.
+
+### <a name="TachoMotorEStop"/>Tacho Motor `estop` - Emergency Stop
+
+Now is as good a time as any to talk about motor safety - and that means the `estop` attribute. Where writing `0` to the `run` attribute puts the motor into the `ramp_down` state, writing _anything_ to the `estop` turns the motor off immediately.
+
+```
+user@ev3dev:~$ echo "foo" > /sys/class/tacho-motor/tacho-motor2/estop
+user@ev3dev:~$ cat /sys/class/tacho-motor/tacho-motor2/state
+idle
+```
+
+Of course, once we've armed the `estop` - writes to the `run` attribute are ignored until the `estop` is disarmed. To make it a little bit harder to enter an unsafe state, disarming is a two-step process.
+
+First, read the `estop` attribute - it will return a random, signed 32 bit value which must be written to the `estop` attribute to unlock it. The example below shows an example of writing an incorrect unlock code, followed by the correct code.
+
+```
+user@ev3dev:~$ cat /sys/class/tacho-motor/tacho-motor2/estop
+45982376
+user@ev3dev:~$ echo 1234567 > /sys/class/tacho-motor/tacho-motor2/estop
+user@ev3dev:~$ cat /sys/class/tacho-motor/tacho-motor2/estop
+45982376
+user@ev3dev:~$ echo 45982376 > /sys/class/tacho-motor/tacho-motor2/estop
+user@ev3dev:~$ cat /sys/class/tacho-motor/tacho-motor2/estop
+0
+````
+
+Note that the `stop_mode` attribute will be set to `coast` to make it easier to move the motor if needed - you may need to set it  back to your original value.
+
+Also  note that you can change any motor attributes _except_ `run`, and they willl take effet immediately.
 
 ### <a name="TachoMotorPulsesPerSecondSP"/>Tacho Motor `pulses_per_second_sp`
 
