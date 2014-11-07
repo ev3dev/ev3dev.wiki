@@ -1,3 +1,9 @@
+---
+
+**This page has been obsoleted as of October 2014. Please refer to <http://www.ev3dev.org/docs/tutorials/setting-up-ethernet-over-usb-on-mac/>.**
+
+---
+
 ## <a name="ConnectingToOSXHost"/> Connecting to an OSX Host
 
 Setting up USB Networking on an OSX host is not too bad. If you're not too familiar with dealing with adding devices on your OSX machine, get a friend to help. Once the setup is done, it's easy to connect to the EV3.

@@ -1,3 +1,9 @@
+---
+
+**This page has been obsoleted as of October 2014. WiFi connections are now handled via brickman, but there are no docs yet.**
+
+---
+
 ## How to Do It
 
 In my original README text for these repos, I mistakenly suggest that it's a good idea to update the `/etc/network/interfaces` file with your wifi details. That's actually a bad idea. It works if you're only ever connected to one wifi network, but if you want to take your EV3 to school or the office then you'll want a more general solution.

@@ -1,6 +1,6 @@
 ---
 
-**This page has been obsoleted as of October 2014. Please refer to <http://www.ev3dev.org/docs/tutorials/setting-up-ethernet-over-usb-on-linux-networkmanager//>.**
+**This page has been obsoleted as of October 2014. Please refer to <http://www.ev3dev.org/docs/tutorials/setting-up-ethernet-over-usb-on-linux-networkmanager/>.**
 
 ---
 
