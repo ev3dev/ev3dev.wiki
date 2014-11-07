@@ -1,4 +1,10 @@
-Have you ever wanted to use the Bluetooth capabilities of your EV3 to their fullest capabilties? Ever wanted to set up a serial console, or stream audio to an external speaker for better sound? What about using a Bluetooth mouse to control your bot, or adding keyboard input. Read on to find out how to do these things ...
+---
+
+**This page is obsolete. It applies to BlueZ 4. ev3dev-jessie uses BlueZ 5.**
+
+---
+
+Have you ever wanted to use the Bluetooth capabilities of your EV3 to their fullest capabilities? Ever wanted to set up a serial console, or stream audio to an external speaker for better sound? What about using a Bluetooth mouse to control your bot, or adding keyboard input. Read on to find out how to do these things ...
 
 ### Table of Contents
 
