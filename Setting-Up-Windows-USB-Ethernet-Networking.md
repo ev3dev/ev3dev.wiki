@@ -1,3 +1,9 @@
+---
+
+**This page has been obsoleted as of October 2014. Please refer to <http://www.ev3dev.org/docs/tutorials/setting-up-ethernet-over-usb-on-windows/>.**
+
+---
+
 ## <a name="ConnectingToWindowsHost"/> Connecting to a Windows Host
 
 This set of instructions is a bit heavy on screenshots, and it's designed for Windows 7 - I have no idea if it will work on Windows 8. The first person to confirm it works on Windows 8 gets a nice thank-you in this wiki!
