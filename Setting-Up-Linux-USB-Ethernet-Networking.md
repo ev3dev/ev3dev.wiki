@@ -1,3 +1,9 @@
+---
+
+**This page has been obsoleted as of October 2014. Please refer to <http://www.ev3dev.org/docs/tutorials/setting-up-ethernet-over-usb-on-linux-networkmanager//>.**
+
+---
+
 ## <a name="ConnectingToLinuxHost"/> Connecting to a Linux Host
 
 Before doing anything, check to see what the existing network devices are on your Linux host:
