@@ -2,7 +2,7 @@
 
 ## Getting brickstrap
 
-`brickstrap` is available as a .deb package from the ev3dev.org package repository. To help preserve our sanity, we are only going to officially support using brickstrap on one OS, namely Ubuntu trusty (or maybe Debian wheezy - we haven't decided for sure yet). So, if you are not already running [trusty](http://www.ubuntu.com/download/server), you will need to install it in a [virtual machine](https://www.virtualbox.org/wiki/Downloads). We recommend installing the server version because it requires less memory and you don't need a graphical desktop for what we are doing.
+`brickstrap` is available as a .deb package from the ev3dev.org package repository. To help preserve our sanity, we are only going to officially support using brickstrap on one OS, namely Ubuntu trusty (or maybe Debian jessie - we haven't decided for sure yet). Also, we only support 64-bit host machines (there are some unresolved issues that prevent brickstrap from working correctly on 32-bit). So, if you are not already running [trusty](http://www.ubuntu.com/download/server), you will need to install it in a [virtual machine](https://www.virtualbox.org/wiki/Downloads). We recommend installing the server version because it requires less memory and you don't need a graphical desktop for what we are doing.
 
 TODO: Need to create a page for setting up a VM and move this info there because it applies to more than just brickstrap. For now, there is plenty of documentation on setting up a VM floating around the web - just do a search.
 
