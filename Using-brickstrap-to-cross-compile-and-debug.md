@@ -42,7 +42,7 @@ Once brickstrap has finished, you can get a bash shell inside of the directory t
 
     user@host:~/work$ brickstrap -b ev3dev-jessie -d ev3dev-work shell
 
-Now, you can install packages and run programs almost just as if you were on the actual EV3. For starters, you will want to install `build-essential`. If you want to use any extra libraries, most have `-dev` packages that you will need to install. We should probably setup a non-root user, but for now, we are going to do everything as (fake)root.
+Now, you can install packages and run programs almost just as if you were on the actual EV3. Don't forget to run `apt-get update` first! For starters, you will want to install `build-essential`. If you want to use any extra libraries, most have `-dev` packages that you will need to install. We should probably setup a non-root user, but for now, we are going to do everything as (fake)root.
 
     root@host:~# apt-get install build-essential
 
