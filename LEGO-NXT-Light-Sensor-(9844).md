@@ -1,1 +1,0 @@
-This page has moved to <http://www.ev3dev.org/docs/sensors/lego-nxt-light-sensor>.
