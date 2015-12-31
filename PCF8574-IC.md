@@ -1,1 +1,0 @@
-This page has been moved to <http://www.ev3dev.org/docs/sensors/mindsensors.com-sensor-building-kit-for-nxt-with-pcf8574-ic>.
