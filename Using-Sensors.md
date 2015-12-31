@@ -1,1 +1,0 @@
-This page has been move to <http://www.ev3dev.org/docs/sensors/>.
