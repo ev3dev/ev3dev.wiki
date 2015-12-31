@@ -1,1 +1,0 @@
-This page has been moved to <http://www.ev3dev.org/docs/sensors/lego-nxt-ultrasonic-sensor/>.
