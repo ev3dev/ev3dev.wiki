@@ -1,1 +1,0 @@
-This page has been moved to http://www.ev3dev.org/docs/tutorials/setting-up-ethernet-over-usb-on-windows/
