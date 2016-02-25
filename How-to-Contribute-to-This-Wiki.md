@@ -1,1 +1,0 @@
-We are in the process of migrating the documentation from the wiki to <http://www.ev3dev.org/docs>, so don't contribute to this wiki. Instead, contribute to <https://github.com/ev3dev/ev3dev.github.io>. :wink: 
