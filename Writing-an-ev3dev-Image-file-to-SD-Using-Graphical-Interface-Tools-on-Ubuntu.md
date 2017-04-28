@@ -1,1 +1,0 @@
-This page has been moved to http://www.ev3dev.org/docs/tutorials/writing-sd-card-image-ubuntu-disk-image-writer/
