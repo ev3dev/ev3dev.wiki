@@ -1,1 +1,0 @@
-Moved to <http://www.ev3dev.org/docs/tutorials/setting-up-an-nfs-file-share/>.
