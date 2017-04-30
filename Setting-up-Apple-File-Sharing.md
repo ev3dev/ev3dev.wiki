@@ -19,3 +19,8 @@ On your Mac:
 * Finder will now show a *Home Directory* folder - this is the same as `/home/robot/` on the EV3
 * Double-click *Home Directory* to open it
 * You can now browse and edit files on your EV3 remotely
+
+Notes:
+
+* This uses a significant chunk of memory on your EV3
+* You can use `systemctl` to control the service, for example, `sudo systemctl disable netatalk` will prevent it from running on boot and `sudo systemctl enable netatalk` will enable it again
