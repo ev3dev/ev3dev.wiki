@@ -1,5 +1,7 @@
 Here is one way to share files with macOS.
 
+**NOTE:** The `netatalk` is not available for Jessie, it is only available in Stretch.
+
 On the EV3:
 
     sudo apt-get update
