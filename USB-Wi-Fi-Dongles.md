@@ -7,7 +7,7 @@ This is a list of Wi-Fi dongles that have been tested with ev3dev. Please and an
 * `7392:7811 Edimax Technology Co., Ltd EW-7811Un 802.11n Wireless Adapter [Realtek RTL8188CUS]`
   * This adapter is also mentioned as compatible with the official LEGO firmware on the LEGO Education website.
 * `0bda:8176 Realtek Semiconductor Corp. RTL8188CUS 802.11n WLAN Adapter`
-  * This adapter is [available from Dexter Industries](https://www.dexterindustries.com/shop/wifi-dongle-for-raspberry-pi/) - it has EP-N85008GS printed on the device itself.
+  * This adapter is [available from Dexter Industries](https://www.dexterindustries.com/shop/wifi-dongle-for-raspberry-pi/) - their version has EP-N85008GS printed on the device itself.
   * It is not officially supported by LEGO, but is known to work with the official firmware since it uses the same chipset as the Edimax.
 
 Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
