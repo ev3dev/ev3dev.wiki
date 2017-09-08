@@ -10,7 +10,7 @@ This is a list of Wi-Fi dongles that have been tested with ev3dev. Please add an
   * This adapter is [available from Dexter Industries](https://www.dexterindustries.com/shop/wifi-dongle-for-raspberry-pi/) - their version has EP-N85008GS printed on the device itself.
   * It is not officially supported by LEGO, but is known to work with the official firmware since it uses the same chipset as the Edimax.
 
-Built-in Wi-Fi on the Raspberry Pi 3 and the Raspberry Pi Zero W is also supported.
+Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
 
 # Known Working Dongles
 
