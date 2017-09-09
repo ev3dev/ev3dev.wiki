@@ -17,6 +17,9 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
 * `0b05:17ba ASUSTek Computer, Inc. N10 Nano 802.11n Network Adapter [Realtek RTL8192CU]`
   * This is the ASUS USB-N10 Nano adapter, similar to the Edimax
 
+* `0bda:8172 Realtek Semiconductor Corp. RTL8191SU 802.11n WLAN Adapter`
+  * This is a dongle with external antenna. 
+    Text printed on the dongle:  IEEE802.11N 300M Wireless USB adapter
 
 # Known NOT Working Dongles
 
