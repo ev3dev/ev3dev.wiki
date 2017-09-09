@@ -24,11 +24,9 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
 * `148f:5370 Ralink Technology, Corp. RT5370 Wireless Adapter`
   * This is a very small dongle with no identification 
   
-* `0df6:0079 Sitecom Europe B.V.`
-  * This is a Sitecom model WLA-3001 v1001 (small print on the USB connector) 
-
-
 
 # Known NOT Working Dongles
 
-* 
+
+* `0df6:0079 Sitecom Europe B.V.`
+  * This is a Sitecom model WLA-3001 v1001 (small print on the USB connector) Device is recognized, but no driver loaded.
