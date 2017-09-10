@@ -22,8 +22,10 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
     Text printed on the dongle:  IEEE802.11N 300M Wireless USB adapter
 
 * `148f:5370 Ralink Technology, Corp. RT5370 Wireless Adapter`
-  * This is a very small dongle with no identification 
-  
+  * This is a very small dongle with no identification
+
+* `2001:3a02 D-Link Corp. DWL-G132 [Atheros AR5523]`
+  * This is pretty big
 
 # Known NOT Working Dongles
 
