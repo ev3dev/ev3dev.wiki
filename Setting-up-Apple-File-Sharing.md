@@ -24,5 +24,5 @@ On your Mac:
 
 Notes:
 
-* This uses a significant chunk of memory on your EV3
+* This will take up a substantial amount of memory on your EV3
 * You can use `systemctl` to control the service, for example, `sudo systemctl disable netatalk` will prevent it from running on boot and `sudo systemctl enable netatalk` will enable it again
