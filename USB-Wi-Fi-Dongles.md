@@ -32,3 +32,7 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
 
 * `0df6:0079 Sitecom Europe B.V.`
   * This is a Sitecom model WLA-3001 v1001 (small print on the USB connector) Device is recognized, but no driver loaded.
+
+# Additional Information
+
+There is a list of Linux Wi-Fi drivers [here](https://wireless.wiki.kernel.org/en/users/drivers). If you have a device on this list and it doesn't seem to be working, let us know. We may just need to turn on the driver in the kernel configuration.
