@@ -1,4 +1,4 @@
-# How do you switch back to the official LEGO firmware after using ev3dev?
+## How do you switch back to the official LEGO firmware after using ev3dev?
 
 **Simply remove the microSD card from the EV3 (when it is powered off).**
 
