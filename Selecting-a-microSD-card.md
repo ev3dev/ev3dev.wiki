@@ -5,6 +5,7 @@ TODO: It looks like there are some new ratings for [Application Performance Clas
 It looks like this article has some helpful information: http://www.theatreofnoise.com/2013/08/choosing-micro-sd-card-for-your-phone.html
 
 Benchmarks:
+* https://www.jeffgeerling.com/blog/2018/raspberry-pi-microsd-card-performance-comparison-2018
 * https://lechnology.com/2017/04/microsd-card-benchmark-for-ev3-and-raspberry-pi-3/
 * http://www.pidramble.com/wiki/benchmarks/microsd-cards
 * http://jgp.net/microsd-card-performance-raspberry-pi/
