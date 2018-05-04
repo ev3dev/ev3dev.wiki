@@ -1,7 +1,11 @@
 ### This page is for blueman, bluetooth manager.
-In Archlinux, you have to execute a few things before [Connecting to the Internet via Bluetooth ](http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-bluetooth/).
-
-cf.[bluetooth](https://wiki.archlinux.org/index.php/bluetooth)
+In Archlinux, you have to execute a few things before [Connecting to the Internet via Bluetooth ](http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-bluetooth/).  
+  
+**cf.**  
+[bluetooth(Arch)](https://wiki.archlinux.org/index.php/bluetooth)  
+[blueman(Arch)](https://wiki.archlinux.org/index.php/Blueman)  
+[blueman_issue#863](https://github.com/blueman-project/blueman/issues/863)  
+    
 1. Make sure that "btusb" kernel module is loded
 2. Do ``$ pacman -Syy``
 3. Install these packages:
@@ -16,6 +20,7 @@ netctl
 net-tools
 dnsmasq
 ````
+> **NOTE**: According blueman developer, blueman also supports `ip` command from `iproute2` package.
 
 4. Follow [Connecting to the Internet via Bluetooth ](http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-bluetooth/) after 
 
