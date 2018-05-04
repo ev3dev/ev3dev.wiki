@@ -20,7 +20,7 @@ netctl
 net-tools
 dnsmasq
 ````
-> **NOTE**: According blueman developer, blueman also supports `ip` command from `iproute2` package.
+> **NOTE**: According to blueman developer, blueman also supports `ip` command from `iproute2` package.
 
 4. Follow [Connecting to the Internet via Bluetooth ](http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-bluetooth/) after 
 
