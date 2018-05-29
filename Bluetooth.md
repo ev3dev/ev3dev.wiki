@@ -26,4 +26,4 @@ In Archlinux, you have to execute a few things before [Connecting to the Interne
 
 4. Follow [Connecting to the Internet via Bluetooth ](http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-bluetooth/) after 
 
-If you cannot connect, let me (@aacco) know.
+(by@aacco)
