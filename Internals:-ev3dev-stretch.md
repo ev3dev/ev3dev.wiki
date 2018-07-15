@@ -2,7 +2,7 @@ This page contains some information on some of the internal workings of ev3dev-s
 
 # Analog polling rate
 
-**Note:** This only applies to EV3 and FatcatLab EVB, it does not apply to any Raspberry-Pi-based devices.
+**Note:** This section only applies to EV3 and FatcatLab EVB, it does not apply to any Raspberry-Pi-based devices.
 
 ## Background
 
@@ -49,3 +49,24 @@ The raw analog values can also be read directly via sysfs. As mentioned, this is
         36
 
 The channel mapping can be found [here](https://www.ev3dev.org/docs/kernel-hackers-notebook/ev3-adc/) or in the schematics of the official hardware developer kit from the LEGO MINDSTORMS website.
+
+# PRU Quadrature Encoder
+
+**Note:** This section only applies to EV3 and FatcatLab EVB, it does not apply to any Raspberry-Pi-based devices.
+
+Since the `ev3dev-2.2.0` kernel release, the quadrature encoders (the thing that measures the position and speed of the motor) are now implemented using one of the Programmable Runtime Units (PRUs) on the EV3's CPU. This significantly reduces the number of interrupts to the CPU when motors are running and makes measuring the speed more accurate.
+
+Similar to the analog inputs, the quadrature encoders use the IIO subsystem in the Linux kernel. They are currently polled every 2 milliseconds (even when no motors are connected). This can be changed via an IIO trigger as described in analog section above.
+
+The "raw" values can also be read via sysfs. The values are quadrature encoder counts in 4x mode. This means each rising and falling edge of both the A and B lines. The old ev3dev motor driver and official LEGO firmware both only read the rising and falling edge of one pin (2x mode), which give 360 counts per rotation (which nicely coincides with 360 degrees in 1 rotation). The tacho-motor interface still gives this value in ev3dev-stretch (so that we don't break peoples' programs). The 4x mode values are available separately though. These will give 720 counts per rotation instead of 360.
+
+* Make sure we have the right IIO device:
+
+        $ cat /sys/bus/iio/devices/iio\:device1/name 
+        ev3-tacho
+
+* Read output port A:
+
+        $ cat /sys/bus/iio/devices/iio\:device1/in_count0_raw 
+        2852
+
