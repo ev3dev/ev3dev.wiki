@@ -27,6 +27,16 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
 * `2001:3a02 D-Link Corp. DWL-G132 [Atheros AR5523]`
   * This is pretty big
 
+* `2001:331b D-Link Corp. DWA-121 rev B1`
+  * Very small and cheap device.
+  * Supported by the rtl8188eu driver, but isn't detected yet by the driver supplied with the ev3dev-stretch beta.
+
+    Workaround:  
+    Create a new udev rule  
+    `nano /etc/udev/rules.d/99-dwa121.rules`  
+    And add the following line:  
+    `ACTION=="add", ATTRS{idVendor}=="2001", ATTRS{idProduct}=="331b", RUN+="/sbin/modprobe 8188eu" RUN+="/bin/sh -c 'echo 2001 331b > /sys/bus/usb/drivers/r8188eu/new_id'"`
+
 # Known NOT Working Dongles
 
 
