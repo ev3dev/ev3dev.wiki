@@ -37,6 +37,9 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
     And add the following line:  
     `ACTION=="add", ATTRS{idVendor}=="2001", ATTRS{idProduct}=="331b", RUN+="/sbin/modprobe 8188eu" RUN+="/bin/sh -c 'echo 2001 331b > /sys/bus/usb/drivers/r8188eu/new_id'"`
 
+* `1385:4250 Netgear, Inc WG111T`
+  * This is also pretty big
+
 # Known NOT Working Dongles
 
 
