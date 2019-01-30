@@ -1,6 +1,7 @@
-### Getting Blueman to Work on Archlinux
+### Getting Blueman to Work on Linux(especially Archlinux)
 
 In Archlinux, you have to execute a few things before [Connecting to the Internet via Bluetooth](http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-bluetooth/).  
+If you get exception error in blueman>Local Service, This page may help you solve it.
   
 **cf.**  
 [bluetooth(Arch)](https://wiki.archlinux.org/index.php/bluetooth)  
@@ -26,4 +27,4 @@ In Archlinux, you have to execute a few things before [Connecting to the Interne
 
 4. Follow [Connecting to the Internet via Bluetooth ](http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-bluetooth/) after 
 
-Of cource, welcome to revise! (by @aacco)
+Of course, welcome to revise! (by @aacco)
