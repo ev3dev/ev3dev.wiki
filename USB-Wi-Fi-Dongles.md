@@ -24,6 +24,9 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
 * `148f:5370 Ralink Technology, Corp. RT5370 Wireless Adapter`
   * This is a very small dongle with no identification
 
+* `13b1:002f Linksys AE1000 v1 802.11n [Ralink RT3572]`
+  * Although it doesn't work in EV3-G, it works in EV3Dev.
+
 * `2001:3a02 D-Link Corp. DWL-G132 [Atheros AR5523]`
   * This is pretty big
 
@@ -40,8 +43,8 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
 * `1385:4250 Netgear, Inc WG111T`
   * This is also pretty big
 
-# Known NOT Working Dongles
 
+# Known NOT Working Dongles
 
 * `0df6:0079 Sitecom Europe B.V.`
   * This is a Sitecom model WLA-3001 v1001 (small print on the USB connector) Device is recognized, but no driver loaded.
