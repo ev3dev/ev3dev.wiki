@@ -1,6 +1,6 @@
-TODO: explain microSDHC, class 2/4/6/10, UHS-I/II/III, U1/3, 500/633/1000x and why these don't really matter (sequential vs. random)
+Lego recommends cards with Application PerformanceClass A1 [Application Performance Class](https://www.sdcard.org/downloads/pls/latest_whitepapers/Application_Peformance_Class_White_Paper.pdf). The size should be between 4 to 32 GB (more is not supported).
 
-TODO: It looks like there are some new ratings for [Application Performance Class](https://www.sdcard.org/downloads/pls/latest_whitepapers/Application_Peformance_Class_White_Paper.pdf) - this looks useful.
+The old microSDHC speed classes 2/4/6/10, UHS-I/II/III, U1/3, 500/633/1000x don't really matter because they only care for sequential read/write of single large files, like they're needed for storing picture or videos. An EV3 (or Raspi, ...) needs to work with lots of small files with random access. That's only incorporated in Application PerformanceClass.
 
 It looks like this article has some helpful information: http://www.theatreofnoise.com/2013/08/choosing-micro-sd-card-for-your-phone.html
 
