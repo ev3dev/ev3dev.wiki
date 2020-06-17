@@ -14,6 +14,9 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
 
 # Known Working Dongles
 
+* `TP-Link TL-WN722N Adapter USB wireless N150`
+  * Very small dongle and works perfectly with ev3Dev
+
 * `0b05:17ba ASUSTek Computer, Inc. N10 Nano 802.11n Network Adapter [Realtek RTL8192CU]`
   * This is the ASUS USB-N10 Nano adapter, similar to the Edimax
 
