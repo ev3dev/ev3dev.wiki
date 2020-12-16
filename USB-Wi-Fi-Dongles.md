@@ -1,4 +1,4 @@
-This is a list of Wi-Fi dongles that have been tested with ev3dev. Please add any device you may have. Please use the name listed by running `lsusb`, including the the USB vendor id and product id (the part that looks like 0000:0000).
+This is a list of Wi-Fi dongles that have been tested with ev3dev-stretch. Please add any device you may have. Please use the name listed by running `lsusb`, including the the USB vendor id and product id (the part that looks like 0000:0000).
 
 # Officially Supported Dongles
 
