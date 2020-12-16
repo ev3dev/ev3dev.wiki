@@ -47,12 +47,8 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
   * This is also pretty big
 
 * `0bda:0179 Realtek Semiconductor Corp. RTL8188ETV Wireless LAN 802.11n Network Adapter`
-  * ev3-jessie - not supported
-  * ev3-stretch - **supported**
 
 * `148f:7601 Ralink Technology, Corp. MT7601U Wireless Adapter`
-  * ev3-jessie - not supported
-  * ev3-stretch - **supported**
 
 
 # Known NOT Working Dongles
