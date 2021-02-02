@@ -1,5 +1,9 @@
 This is a list of Wi-Fi dongles that have been tested with ev3dev-stretch. Please add any device you may have. Please use the name listed by running `lsusb`, including the the USB vendor id and product id (the part that looks like 0000:0000).
 
+# Edimax Alert
+
+Users have reported that the popular Edimax EW-7811Un has a new USB ID (`7392:b811`) and no longer works out of the box. See [this issue](https://github.com/ev3dev/ev3dev/issues/1457) for more in formation and a link to a workaround.
+
 # Officially Supported Dongles
 
 * `0846:9030 NetGear, Inc. WNA1100 Wireless-N 150 [Atheros AR9271]`
