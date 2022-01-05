@@ -44,7 +44,7 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
 
     Workaround:  
     Create a new udev rule  
-    `nano /etc/udev/rules.d/99-dwa121.rules`  
+    `sudo nano /etc/udev/rules.d/99-dwa121.rules`  
     And add the following line:  
     `ACTION=="add", ATTRS{idVendor}=="2001", ATTRS{idProduct}=="331b", RUN+="/sbin/modprobe 8188eu" RUN+="/bin/sh -c 'echo 2001 331b > /sys/bus/usb/drivers/r8188eu/new_id'"`
 
