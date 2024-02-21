@@ -22,6 +22,9 @@ Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
 
 # Known Working Dongles
 
+* `2357:0109 TP-Link TL WN823N RTL8192EU`
+    * IMPORTANT: To enable the correct driver, you have to edit `/etc/modprobe.d/ev3.conf` and enable the blocklisted `rtl8xxxu` driver. See [this issue](https://github.com/ev3dev/ev3dev/issues/1610#issuecomment-1940015110). 
+
 * `0b05:17ba ASUSTek Computer, Inc. N10 Nano 802.11n Network Adapter [Realtek RTL8192CU]`
   * This is the ASUS USB-N10 Nano adapter, similar to the Edimax
 
