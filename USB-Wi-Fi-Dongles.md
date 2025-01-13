@@ -17,6 +17,7 @@ The ASUS N10 Nano also appears to have switched to a different USB ID.
 * `0bda:8176 Realtek Semiconductor Corp. RTL8188CUS 802.11n WLAN Adapter`
   * At one time, there was [a Dexter Industries branded](https://www.dexterindustries.com/shop/wifi-dongle-for-raspberry-pi/) dongle available - their version has EP-N85008GS printed on the device itself.
   * As of 2024, there is a Netis branded "WF2120 Wireless N150 Nano USB Dongle" available on Amazon that uses this same USB ID.
+  * The same chip is also present in "LogiLink WL0084A REV.A v.2.0 Nano".
   * It is not officially supported by LEGO, but is known to work with the official firmware since it uses the same chipset as the Edimax.
 
 Built-in Wi-Fi on the Raspberry Pi 3 is also supported.
