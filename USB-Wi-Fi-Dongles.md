@@ -4,7 +4,7 @@ This is a list of Wi-Fi dongles that have been tested with ev3dev-stretch. Pleas
 
 Manufacturers may change the chipset in a dongle without changing the name on the package. Don't buy a dongle based on the name alone, it may not work! The numbers that really matters are the USB Vendor ID and Product ID (VID/PID). These are the numbers below that look like `0846:9030`.
 
-Users have reported that new models of the popular Edimax EW-7811Un have a new USB ID (`7392:b811`) and no longer works out of the box. See [this issue](https://github.com/ev3dev/ev3dev/issues/1457) for more in formation and a link to a workaround.
+Users have reported that new models of the popular Edimax EW-7811Un have a new USB ID **V2** (`7392:b811`) and no longer works out of the box. See [this issue](https://github.com/ev3dev/ev3dev/issues/1457) for more in formation and a link to a workaround.
 
 The ASUS N10 Nano also appears to have switched to a different USB ID.
 
